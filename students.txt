@@ -1,0 +1,10 @@
+101 Satya 87.5
+102 Suresh 76.0
+103 Ramesh 92.3
+104 Kiran 68.4
+105 Manoj 81.2
+106 Priya 95.0
+107 Divya 73.5
+108 Akash 88.8
+109 Teena 69.9
+110 Rohit 90.7
